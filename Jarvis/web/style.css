@@ -1,0 +1,144 @@
+/* GLOBAL */
+body {
+  margin: 0;
+  background: radial-gradient(circle at center, #071521, #000);
+  font-family: "Segoe UI", sans-serif;
+  color: #7fe9ff;
+  overflow: hidden;
+}
+
+/* HUD GRID */
+.hud-grid {
+  position: fixed;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(0,234,255,.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0,234,255,.05) 1px, transparent 1px);
+  background-size: 40px 40px;
+  opacity: 0.35;
+  pointer-events: none;
+}
+
+/* VIGNETTE */
+.hud-vignette {
+  position: fixed;
+  inset: 0;
+  background: radial-gradient(circle at center, transparent 40%, rgba(0,0,0,.85));
+  pointer-events: none;
+}
+
+/* JARVIS WRAPPER */
+.jarvis-wrapper {
+  position: relative;
+  width: 260px;
+  height: 340px;
+}
+
+/* RINGS */
+.ring {
+  position: absolute;
+  border-radius: 50%;
+  border: 2px solid rgba(0, 234, 255, 0.3);
+  animation: spin linear infinite;
+  z-index: 1;
+}
+
+.outer {
+  width: 260px;
+  height: 260px;
+  animation-duration: 14s;
+}
+
+.middle {
+  width: 220px;
+  height: 220px;
+  top: 20px;
+  left: 20px;
+  animation-duration: 10s;
+  animation-direction: reverse;
+}
+
+.inner {
+  width: 180px;
+  height: 180px;
+  top: 40px;
+  left: 40px;
+  animation-duration: 6s;
+}
+
+/* CORE */
+.core {
+  position: absolute;
+  width: 140px;
+  height: 140px;
+  top: 60px;
+  left: 60px;
+  border-radius: 50%;
+  background: radial-gradient(circle, #00eaff, #004c5c);
+  box-shadow:
+    0 0 20px #00eaff,
+    inset 0 0 25px rgba(255,255,255,.15);
+  animation: pulse 2s infinite;
+  z-index: 2;
+}
+
+/* STATUS CONTAINER */
+.jarvis-status {
+  position: absolute;
+  top: 270px;
+  width: 100%;
+  z-index: 3;
+}
+
+/* STATUS TEXT */
+.status {
+  font-size: 18px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.status.offline {
+  color: #5fb8c4;
+  opacity: 0.8;
+}
+
+/* MESSAGE TEXT */
+.text {
+  font-size: 14px;
+  color: #a6f3ff;
+  min-height: 18px;
+}
+
+/* WAVE */
+.wave {
+  margin-top: 10px;
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+}
+
+.wave span {
+  width: 6px;
+  height: 10px;
+  background: #00eaff;
+  animation: wave 1.2s infinite ease-in-out;
+  opacity: 0;
+}
+
+/* ANIMATIONS */
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+@keyframes pulse {
+  0%   { box-shadow: 0 0 15px #00eaff; }
+  50%  { box-shadow: 0 0 45px #00eaff; }
+  100% { box-shadow: 0 0 15px #00eaff; }
+}
+
+@keyframes wave {
+  0% { height: 8px; opacity: .2; }
+  50% { height: 26px; opacity: 1; }
+  100% { height: 8px; opacity: .2; }
+}
