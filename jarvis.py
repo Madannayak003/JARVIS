@@ -577,4 +577,4 @@ if __name__ == "__main__":
                 previous_window()
 
             # reset so it listens again
-            query = None
+            query = None                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     
