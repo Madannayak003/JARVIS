@@ -179,9 +179,9 @@ python jarvis.py
 
 ### The Jarvis HUD will open automatically in your browser.
 
-## 🧪 Build Standalone EXE
-
 ---
+
+## 🧪 Build Standalone EXE.
 
 ### 🔹 Build EXE
  python -m PyInstaller ^
@@ -197,15 +197,27 @@ dist/ASSISTANT.exe
 
 ### Double-click to run — no Python required.
 
+---
+
 ## 🗣️ Example Voice Commands
+
 Hey Jarvis
+
 open chrome
+
 volume up
+
 open vs code
+
 minimise
+
 previous
+
 close window
+
 go to sleep
+
+---
 
 ## ⚠️ Known Limitations
 
@@ -214,6 +226,8 @@ Speech recognition accuracy depends on microphone quality
 Window commands act on the currently active window
 
 Chrome must be in focus for tab-related actions
+
+---
 
 ## 🔮 Future Improvements
 
@@ -229,10 +243,15 @@ Weather & news integration
 
 Offline speech recognition
 
+---
+
 ## 📜 License
 
 This project is for learning and personal use.
+
 You are free to modify and extend it.
+
+---
 
 ## ❤️ Acknowledgements
 
