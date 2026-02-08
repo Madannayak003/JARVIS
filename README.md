@@ -142,6 +142,7 @@ Control your system hands-free:
 ## 📁 Project Structure
 
 ASSISTENT/
+
 │── jarvis.py
 
 │── jarvis.ico
@@ -185,11 +186,17 @@ python jarvis.py
 
 ### 🔹 Build EXE
  python -m PyInstaller ^
+
  --onefile ^
+
  --noconsole ^
+
  --name ASSISTANT ^
+
  --icon jarvis.ico ^
+
  --add-data "Jarvis/web;Jarvis/web" ^
+
  jarvis.py
 
 ### 🔹 Output
@@ -201,66 +208,48 @@ dist/ASSISTANT.exe
 
 ## 🗣️ Example Voice Commands
 
-Hey Jarvis
-
-open chrome
-
-volume up
-
-open vs code
-
-minimise
-
-previous
-
-close window
-
-go to sleep
+- Hey Jarvis
+- open chrome
+- volume up
+- open vs code
+- minimise
+- previous
+- close window
+- go to sleep
 
 ---
 
 ## ⚠️ Known Limitations
 
-Speech recognition accuracy depends on microphone quality
-
-Window commands act on the currently active window
-
-Chrome must be in focus for tab-related actions
+- Speech recognition accuracy depends on microphone quality
+- Window commands act on the currently active window
+- Chrome must be in focus for tab-related actions
 
 ---
 
 ## 🔮 Future Improvements
 
-Native desktop window (no browser)
-
-System tray integration
-
-Command history panel
-
-Per-app volume control
-
-Weather & news integration
-
-Offline speech recognition
+- Native desktop window (no browser)
+- System tray integration
+- Command history panel
+- Per-app volume control
+- Weather & news integration
+- Offline speech recognition
 
 ---
 
 ## 📜 License
 
-This project is for learning and personal use.
-
-You are free to modify and extend it.
+- This project is for learning and personal use.
+- You are free to modify and extend it.
 
 ---
 
 ## ❤️ Acknowledgements
 
-Inspired by:
-
-Iron Man / Jarvis AI concept
-
-Windows desktop automation community
-
-Open-source Python ecosystem
+- Inspired by:
+- Iron Man / Jarvis AI concept
+- Windows desktop automation community
+- Open-source Python ecosystem
 
 ---
